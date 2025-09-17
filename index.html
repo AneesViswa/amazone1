@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazone Clone by Anees</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="script.js">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+<body>
+    <nav>
+        <a href="index.html">
+            <img src="./amazon_clone_img/assets/amazon_logo.png" alt="" width="100">
+        </a>
+        <div class="nav-country">
+            <img src="./amazon_clone_img/assets/location_icon.png" alt="" height="20">
+            <div>
+                <p>Deliver to</p>
+                <h1>United Kingdom</h1>
+            </div>
+        </div>
+        <div class="nav-search">
+            <div class="nav-search-gategory">
+                <p>All</p>
+                <img src="./amazon_clone_img/assets/dropdown_icon.png" alt="" height="12">
+            </div>
+            <input type="text" class="nav-search-input" placeholder="Search Amazone">
+            <img src="/amazon_clone_img/assets/search_icon.png" alt="" class="nav-search-icon">
+        </div>
+        <div class="nav-language">
+            <img src="/amazon_clone_img/assets/us_flag.png" alt="" width="25px">
+            <p>EN</p>
+            <img src="/amazon_clone_img/assets/dropdown_icon.png" alt="" width="8px">
+        </div>
+        <div class="nav-text">
+            <p>Hello,Sign in</p>
+            <h1>Account & Lists <img src="/amazon_clone_img/assets/dropdown_icon.png" width="8px" alt=""></h1>
+        </div>
+        <div class="nav-text">
+            <p>Return</p>
+            <h1>& Orders<img src="/amazon_clone_img/assets/dropdown_icon.png" width="8px" alt=""></h1>
+        </div>
+        <a href="" class="nav-cart">
+            <img src="/amazon_clone_img/assets/cart_icon.png" width="35px" alt="">
+            <h4>Cart</h4>
+        </a>
+    </nav>
+    <div class="nav-bottom">
+        <div id="menu-toggle">
+            <img src="/amazon_clone_img/assets/menu_icon.png" width="25px" alt="Menu Icon">
+            <p>All</p>
+        </div>
+        <p>Today's Deals</p>
+        <p>Customer service</p>
+        <p>Registry</p>
+        <p>Gift Cards</p>
+        <p>Sell</p>
+    </div>
+
+    <div class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h3>Menu</h3>
+            <span id="close-sidebar">&times;</span>
+        </div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#deal-s">Deals</a></li>
+            <li>Customer Service</li>
+            <li>Registry</li>
+            <li>Gift Cards</li>
+            <li>Sell</li>
+        </ul>
+    </div>
+
+    <!-- Overlay -->
+    <div class="overlay" id="overlay"></div>
+
+    <div class="header-slider" id="home">
+        <a href="#" class="control_prev"><i class="fa-solid fa-chevron-left"></i></a>
+        <a href="#" class="control_next"><i class="fa-solid fa-chevron-right"></i></a>
+        <ul>
+            <img src="/amazon_clone_img/assets/header1.jpg" alt="" width="" class="header-img">
+            <img src="/amazon_clone_img/assets/header2.jpg" alt="" width="" class="header-img">
+            <img src="/amazon_clone_img/assets/header3.jpg" alt="" width="" class="header-img">
+            <img src="/amazon_clone_img/assets/header4.jpg" alt="" width="" class="header-img">
+            <img src="/amazon_clone_img/assets/header5.jpg" alt="" width="" class="header-img">
+            <img src="/amazon_clone_img/assets/header6.jpg" alt="" width="" class="header-img">
+        </ul>
+    </div>
+
+    <div class="box-row header-box">
+        <div class="box-col">
+            <h3>Free international return</h3>
+            <img src="/amazon_clone_img/assets/box1-1.jpg" alt="">
+            <a href="">shop More</a>
+        </div>
+        <div class="box-col">
+            <h3>Lunar New Year</h3>
+            <img src="/amazon_clone_img/assets/box1-2.jpg" alt="">
+            <a href="">shop More</a>
+        </div>
+        <div class="box-col">
+            <h3>Toy under $25</h3>
+            <img src="/amazon_clone_img/assets/box1-3.jpg" alt="">
+            <a href="">shop More</a>
+        </div>
+        <div class="box-col">
+            <h3>Deals in PCs</h3>
+            <img src="/amazon_clone_img/assets/box1-4.jpg" alt="">
+            <a href="">shop More</a>
+        </div>
+    </div>
+
+    <div class="box-row">
+        <div class="box-col">
+            <h3>Grooming Products</h3>
+            <img src="/amazon_clone_img/assets/box2-1.jpg" alt="">
+            <a href="">shop More</a>
+        </div>
+        <div class="box-col">
+            <h3>Latest Devices</h3>
+            <img src="/amazon_clone_img/assets/box2-2.jpg" alt="">
+            <a href="">shop More</a>
+        </div>
+        <div class="box-col">
+            <h3>Pets Food</h3>
+            <img src="/amazon_clone_img/assets/box2-3.jpg" alt="">
+            <a href="">shop More</a>
+        </div>
+        <div class="box-col">
+            <h3>Fashion Mart</h3>
+            <img src="/amazon_clone_img/assets/box2-4.jpg" alt="">
+            <a href="">shop More</a>
+        </div>
+    </div>
+
+    <div class="products-slider">
+        <h2>Best Seller in Sport & Outdoors</h2>
+        <div class="products">
+            <img src="/amazon_clone_img/assets/product1-1.jpg" alt="">
+            <img src="/amazon_clone_img/assets/product1-2.jpg" alt="">
+            <img src="/amazon_clone_img/assets/product1-3.jpg" alt="">
+            <img src="/amazon_clone_img/assets/product1-4.jpg" alt="">
+            <img src="/amazon_clone_img/assets/product1-5.jpg" alt="">
+            <img src="/amazon_clone_img/assets/product1-6.jpg" alt="">
+            <img src="/amazon_clone_img/assets/product1-7.jpg" alt="">
+            <img src="/amazon_clone_img/assets/product1-8.jpg" alt="">
+            <img src="/amazon_clone_img/assets/product1-9.jpg" alt="">
+            <img src="/amazon_clone_img/assets/product1-10.jpg" alt="">
+        </div>
+    </div>
+
+    <div class="box-row">
+        <div class="box-col">
+            <h3>Stationary</h3>
+            <img src="/amazon_clone_img/assets/box3-1.jpg" alt="">
+            <a href="">shop More</a>
+        </div>
+        <div class="box-col">
+            <h3>Laptops for study</h3>
+            <img src="/amazon_clone_img/assets/box3-2.jpg" alt="">
+            <a href="">shop More</a>
+        </div>
+        <div class="box-col">
+            <h3>Office chairs</h3>
+            <img src="/amazon_clone_img/assets/box3-3.jpg" alt="">
+            <a href="">shop More</a>
+        </div>
+        <div class="box-col">
+            <h3>Gaming Moinitor</h3>
+            <img src="/amazon_clone_img/assets/box3-4.jpg" alt="">
+            <a href="">shop More</a>
+        </div>
+    </div>
+
+
+    <section id="deal-s"> 
+    <div class="products-slider-with-price">
+        <h2>Deals under $25</h2>
+        <div class="products">
+            <div class="product-card">
+                <div class="product-img-container">
+                    <img src="/amazon_clone_img/assets/product2-1.jpg" alt="">
+                </div>
+                <div class="product-offers">
+                    <p>27% off</p> <span>Deal</span>
+                </div>
+                <p class="products-price">$ <span>14.49</span> List Price:$19.95</p>
+                <h4>This products is the best for you</h4>
+            </div>
+            <div class="product-card">
+                <div class="product-img-container">
+                    <img src="/amazon_clone_img/assets/product2-2.jpg" alt="">
+                </div>
+                <div class="product-offers">
+                    <p>27% off</p> <span>Deal</span>
+                </div>
+                <p class="product-price">$ <span>14.49</span> List Price:$19.95</p>
+                <h4>This products is the best for you</h4>
+            </div>
+            <div class="product-card">
+                <div class="product-img-container">
+                    <img src="/amazon_clone_img/assets/product2-3.jpg" alt="">
+                </div>
+                <div class="product-offers">
+                    <p>27% off</p> <span>Deal</span>
+                </div>
+                <p class="product-price">$ <span>14.49</span> List Price:$19.95</p>
+                <h4>This products is the best for you</h4>
+            </div>
+            <div class="product-card">
+                <div class="product-img-container">
+                    <img src="/amazon_clone_img/assets/product2-4.jpg" alt="">
+                </div>
+                <div class="product-offers">
+                    <p>27% off</p> <span>Deal</span>
+                </div>
+                <p class="product-price">$ <span>14.49</span> List Price:$19.95</p>
+                <h4>This products is the best for you</h4>
+            </div>
+            <div class="product-card">
+                <div class="product-img-container">
+                    <img src="/amazon_clone_img/assets/product2-5.jpg" alt="">
+                </div>
+                <div class="product-offers">
+                    <p>27% off</p> <span>Deal</span>
+                </div>
+                <p class="product-price">$ <span>14.49</span> List Price:$19.95</p>
+                <h4>This products is the best for you</h4>
+            </div>
+            <div class="product-card">
+                <div class="product-img-container">
+                    <img src="/amazon_clone_img/assets/product2-6.jpg" alt="">
+                </div>
+                <div class="product-offers">
+                    <p>27% off</p> <span>Deal</span>
+                </div>
+                <p class="product-price">$ <span>14.49</span> List Price:$19.95</p>
+                <h4>This products is the best for you</h4>
+            </div>
+            <div class="product-card">
+                <div class="product-img-container">
+                    <img src="/amazon_clone_img/assets/product2-7.jpg" alt="">
+                </div>
+                <div class="product-offers">
+                    <p>27% off</p> <span>Deal</span>
+                </div>
+                <p class="product-price">$ <span>14.49</span> List Price:$19.95</p>
+                <h4>This products is the best for you</h4>
+            </div>
+            <div class="product-card">
+                <div class="products-img-container">
+                    <img src="/amazon_clone_img/assets/product2-8.jpg" alt="">
+                </div>
+                <div class="product-offers">
+                    <p>27% off</p> <span>Deal</span>
+                </div>
+                <p class="product-price">$ <span>14.49</span> List Price:$19.95</p>
+                <h4>This products is the best for you</h4>
+            </div>
+            <div class="product-card">
+                <div class="product-img-container">
+                    <img src="/amazon_clone_img/assets/product2-9.jpg" alt="">
+                </div>
+                <div class="product-offers">
+                    <p>27% off</p> <span>Deal</span>
+                </div>
+                <p class="product-price">$ <span>14.49</span> List Price:$19.95</p>
+                <h4>This products is the best for you</h4>
+            </div>
+            <div class="product-card">
+                <div class="product-img-container">
+                    <img src="/amazon_clone_img/assets/product2-10.jpg" alt="">
+                </div>
+                <div class="product-offers">
+                    <p>27% off</p> <span>Deal</span>
+                </div>
+                <p class="product-price">$ <span>14.49</span> List Price:$19.95</p>
+                <h4>This products is the best for you</h4>
+            </div>
+            <div class="product-card">
+                <div class="product-img-container">
+                    <img src="/amazon_clone_img/assets/product2-11.jpg" alt="">
+                </div>
+                <div class="product-offers">
+                    <p>27% off</p> <span>Deal</span>
+                </div>
+                <p class="product-price">$ <span>14.49</span> List Price:$19.95</p>
+                <h4>This products is the best for you</h4>
+            </div>
+        </div>
+    </div>
+    </section>
+    
+    <div class="products-slider">
+        <h2>Best Seller in Sport & Outdoors</h2>
+        <div class="products">
+            <img src="/amazon_clone_img/assets/product1-1.jpg" alt="">
+            <img src="/amazon_clone_img/assets/product1-2.jpg" alt="">
+            <img src="/amazon_clone_img/assets/product1-3.jpg" alt="">
+            <img src="/amazon_clone_img/assets/product1-4.jpg" alt="">
+            <img src="/amazon_clone_img/assets/product1-5.jpg" alt="">
+            <img src="/amazon_clone_img/assets/product1-6.jpg" alt="">
+            <img src="/amazon_clone_img/assets/product1-7.jpg" alt="">
+            <img src="/amazon_clone_img/assets/product1-8.jpg" alt="">
+            <img src="/amazon_clone_img/assets/product1-9.jpg" alt="">
+            <img src="/amazon_clone_img/assets/product1-10.jpg" alt="">
+        </div>
+    </div>
+
+    <div class="box-row">
+        <div class="box-col">
+            <h3>Creating business solution</h3>
+            <img src="/new img/pexels-mizunokozuki-12899151.jpg" width="400px" height="390px" alt="">
+            <a href="">shop More</a>
+        </div>
+        <div class="box-col">
+            <h3>Warm welcome decors</h3>
+            <img src="/new img/pexels-thepaintedsquare-1652394.jpg" width="400px" height="390px" alt="">
+            <a href="">shop More</a>
+        </div>
+        <div class="box-col">
+            <h3>Personal care under $25</h3>
+            <img src="/new img/pexels-bakytzhan-baurzhanov-854600-9951399.jpg" width="400px" height="390px" alt="">
+            <a href="">shop More</a>
+        </div>
+        <div class="box-col">
+            <h3>Upgrade your office furniture</h3>
+            <img src="/new img/pexels-fotios-photos-1957478.jpg" width="400px" height="390px" alt="">
+            <a href="">shop More</a>
+        </div>
+    </div>
+
+    <footer>
+        <img src="/amazon_clone_img/assets/amazon_logo.png" width="100" alt="">
+        <p>&copy; 1996-2025, Amazone.com, Inc. or its affiliates</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
